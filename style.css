@@ -1,0 +1,49 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f7f4; 
+    color: #2d3748;
+}
+.tab-btn.active {
+    border-color: #276749; 
+    background-color: #276749; 
+    color: #ffffff;
+}
+.tab-content {
+    display: none;
+}
+.tab-content.active {
+    display: grid;
+}
+.flow-line::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -2rem;
+    width: 2rem;
+    height: 2px;
+    background-color: #cbd5e0;
+}
+.flow-line-vertical::before {
+    content: '';
+    position: absolute;
+    top: -2rem;
+    left: 50%;
+    width: 2px;
+    height: 2rem;
+    background-color: #cbd5e0;
+    transform: translateX(-50%);
+}
+.chart-container {
+     position: relative; 
+     width: 100%; 
+     max-width: 600px; 
+     margin-left: auto; 
+     margin-right: auto; 
+     height: 300px;
+     max-height: 400px;
+}
+@media (min-width: 768px) { 
+    .chart-container { 
+        height: 350px; 
+    } 
+}

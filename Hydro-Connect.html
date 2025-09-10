@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hydro-Connect: Plataforma Digital para la Hidroponía</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body class="bg-stone-50 text-gray-800">
+
+    <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-green-800">
+                Hydro-Connect
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#vision" class="text-gray-600 hover:text-green-700 transition">Visión</a>
+                <a href="#funcionalidades" class="text-gray-600 hover:text-green-700 transition">Roles</a>
+                <a href="#caracteristicas" class="text-gray-600 hover:text-green-700 transition">Diferenciadores</a>
+                <a href="#monetizacion" class="text-gray-600 hover:text-green-700 transition">Modelo de Negocio</a>
+                <a href="#tecnologia" class="text-gray-600 hover:text-green-700 transition">Tecnología</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#vision" class="block py-2 text-gray-600 hover:text-green-700 transition">Visión</a>
+            <a href="#funcionalidades" class="block py-2 text-gray-600 hover:text-green-700 transition">Roles</a>
+            <a href="#caracteristicas" class="block py-2 text-gray-600 hover:text-green-700 transition">Diferenciadores</a>
+            <a href="#monetizacion" class="block py-2 text-gray-600 hover:text-green-700 transition">Modelo de Negocio</a>
+            <a href="#tecnologia" class="block py-2 text-gray-600 hover:text-green-700 transition">Tecnología</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="vision" class="py-20 md:py-32 bg-green-50">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-green-900 leading-tight">Conectando el Futuro de la Agricultura</h1>
+                <p class="mt-6 text-lg md:text-xl max-w-3xl mx-auto text-gray-700">
+                    Hydro-Connect es una plataforma digital integral, diseñada como un marketplace y red profesional, que une de manera eficiente a productores hidropónicos, consultores expertos y clientes finales. Nuestro objetivo es optimizar la cadena de valor, fomentando la colaboración, la transparencia y el consumo local sostenible.
+                </p>
+            </div>
+        </section>
+
+        <section id="funcionalidades" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Una Plataforma, Tres Roles Clave</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Explora las herramientas diseñadas específicamente para cada actor del ecosistema hidropónico. Selecciona un rol para ver sus funcionalidades.</p>
+                </div>
+
+                <div class="flex justify-center space-x-2 md:space-x-4 mb-8" id="tabs-container">
+                    <button data-target="productores" class="tab-btn active text-sm md:text-base font-semibold py-3 px-4 md:px-6 border-2 border-transparent rounded-full transition duration-300">
+                        🌱 Productores
+                    </button>
+                    <button data-target="consultores" class="tab-btn text-sm md:text-base font-semibold py-3 px-4 md:px-6 border-2 border-transparent rounded-full transition duration-300 hover:bg-green-100">
+                        🔬 Consultores
+                    </button>
+                    <button data-target="clientes" class="tab-btn text-sm md:text-base font-semibold py-3 px-4 md:px-6 border-2 border-transparent rounded-full transition duration-300 hover:bg-green-100">
+                        🛒 Clientes
+                    </button>
+                </div>
+
+                <div id="productores" class="tab-content active grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Perfil y Catálogo</h3>
+                        <p class="mt-2 text-gray-600">Muestra tus cultivos con catálogos dinámicos, imágenes y especificaciones detalladas.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Inventario en Tiempo Real</h3>
+                        <p class="mt-2 text-gray-600">El inventario se actualiza con cada venta para evitar pedidos de productos agotados.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Certificaciones</h3>
+                        <p class="mt-2 text-gray-600">Destaca tus sellos de calidad y sostenibilidad para generar más confianza.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Pricing Dinámico</h3>
+                        <p class="mt-2 text-gray-600">Ajusta precios según demanda, estacionalidad e inventario para maximizar ganancias.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Dashboard de Gestión</h3>
+                        <p class="mt-2 text-gray-600">Panel centralizado para gestionar pedidos, programar entregas y ver historial de ventas.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Acceso a Expertos</h3>
+                        <p class="mt-2 text-gray-600">Conecta con consultores verificados para resolver dudas y optimizar tus procesos.</p>
+                    </div>
+                </div>
+
+                <div id="consultores" class="tab-content grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                     <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Portfolio Profesional</h3>
+                        <p class="mt-2 text-gray-600">Muestra tus casos de éxito, especialización y testimonios para atraer clientes.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Sistema de Reservas</h3>
+                        <p class="mt-2 text-gray-600">Permite que productores y clientes agenden y paguen por tus consultorías fácilmente.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Biblioteca de Recursos</h3>
+                        <p class="mt-2 text-gray-600">Accede y comparte una base de datos con artículos técnicos, guías y estudios.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Diagnóstico Remoto</h3>
+                        <p class="mt-2 text-gray-600">Ofrece asesoría a distancia mediante análisis de fotos y datos de sensores.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Certificación por Niveles</h3>
+                        <p class="mt-2 text-gray-600">Calificación basada en experiencia, formación y reputación para validar tu expertise.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Marketplace de Servicios</h3>
+                        <p class="mt-2 text-gray-600">Ofrece paquetes de servicios especializados como diseño de sistemas o control de plagas.</p>
+                    </div>
+                </div>
+
+                <div id="clientes" class="tab-content grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Búsqueda Geolocalizada</h3>
+                        <p class="mt-2 text-gray-600">Encuentra productores y productos frescos cerca de ti para reducir la huella de carbono.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Filtros Avanzados</h3>
+                        <p class="mt-2 text-gray-600">Filtra por tipo de cultivo, certificaciones, distancia o nombre del productor.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Sistema de Pedidos con Trazabilidad</h3>
+                        <p class="mt-2 text-gray-600">Compra de forma segura y conoce el origen de tu producto, desde la semilla.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Reviews y Calificaciones</h3>
+                        <p class="mt-2 text-gray-600">Califica y lee opiniones de otros para construir una comunidad de confianza.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Entregas Recurrentes</h3>
+                        <p class="mt-2 text-gray-600">Programa pedidos periódicos para tu restaurante, escuela o supermercado.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
+                        <h3 class="font-bold text-lg text-green-800">Acceso a Consultores</h3>
+                        <p class="mt-2 text-gray-600">Conecta con expertos para tus proyectos de autocultivo a cualquier escala.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="caracteristicas" class="py-16 md:py-24 bg-green-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Características Únicas</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Innovamos para crear un ecosistema más inteligente, transparente y sostenible.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                        <div class="text-4xl mb-4">🧠</div>
+                        <h3 class="font-bold text-xl text-green-800">Matching Inteligente</h3>
+                        <p class="mt-2 text-gray-600">Algoritmo que conecta clientes, productores y consultores según necesidades y ubicación.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                        <div class="text-4xl mb-4">🔗</div>
+                        <h3 class="font-bold text-xl text-green-800">Trazabilidad Total</h3>
+                        <p class="mt-2 text-gray-600">Sistema QR que garantiza transparencia total desde la semilla hasta tu mesa.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                        <div class="text-4xl mb-4">🎓</div>
+                        <h3 class="font-bold text-xl text-green-800">Herramientas Educativas</h3>
+                        <p class="mt-2 text-gray-600">Contenido interactivo, tutoriales y guías sobre los beneficios de la hidroponía.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                        <div class="text-4xl mb-4">🌍</div>
+                        <h3 class="font-bold text-xl text-green-800">Calculadora Huella de Carbono</h3>
+                        <p class="mt-2 text-gray-600">Estima el impacto ambiental de cada producto, promoviendo el consumo local.</p>
+                    </div>
+                     <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                        <div class="text-4xl mb-4">💬</div>
+                        <h3 class="font-bold text-xl text-green-800">Comunidad y Foros</h3>
+                        <p class="mt-2 text-gray-600">Espacios de debate por región para compartir conocimientos y experiencias.</p>
+                    </div>
+                     <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                        <div class="text-4xl mb-4">🏆</div>
+                        <h3 class="font-bold text-xl text-green-800">Gamificación Sostenible</h3>
+                        <p class="mt-2 text-gray-600">Incentivos y distintivos para usuarios que demuestren prácticas sostenibles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="monetizacion" class="py-16 md:py-24">
+             <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Modelo de Monetización Sostenible</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Creamos valor para todos los participantes a través de un modelo de negocio diversificado y justo.</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-0">
+                    <div class="grid grid-cols-2 gap-6 md:grid-cols-1 md:gap-8 text-center md:text-right md:pr-8">
+                        <div class="relative">
+                            <h3 class="font-semibold text-lg">Comisión por Transacción</h3>
+                             <p class="text-sm text-gray-600">Un pequeño porcentaje por cada venta en el marketplace.</p>
+                        </div>
+                        <div class="relative">
+                           <h3 class="font-semibold text-lg">Suscripciones Premium</h3>
+                           <p class="text-sm text-gray-600">Planes para productores con beneficios y visibilidad mejorada.</p>
+                        </div>
+                    </div>
+                    <div class="w-48 h-48 bg-green-700 rounded-full flex items-center justify-center text-white font-bold text-xl text-center p-4 shadow-2xl z-10">
+                        Plataforma Hydro-Connect
+                    </div>
+                    <div class="grid grid-cols-2 gap-6 md:grid-cols-1 md:gap-8 text-center md:text-left md:pl-8">
+                         <div class="relative">
+                           <h3 class="font-semibold text-lg">Tarifas por Consultoría</h3>
+                           <p class="text-sm text-gray-600">Porcentaje de cada sesión de consultoría agendada.</p>
+                        </div>
+                        <div class="relative">
+                           <h3 class="font-semibold text-lg">Publicidad Dirigida</h3>
+                           <p class="text-sm text-gray-600">Espacios para proveedores de insumos del sector.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologia" class="py-16 md:py-24 bg-gray-900 text-white">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Tecnología Robusta y Escalable</h2>
+                    <p class="mt-4 text-lg text-gray-400 max-w-2xl mx-auto">Construido con herramientas modernas para una experiencia de usuario fluida y segura.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="font-semibold text-lg text-green-400">App Móvil Nativa (iOS/Android)</h3>
+                        <p class="mt-2 text-gray-300">Para aprovechar al máximo las funcionalidades del dispositivo como GPS y notificaciones.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="font-semibold text-lg text-green-400">Dashboard Web Responsivo</h3>
+                        <p class="mt-2 text-gray-300">Experiencia de usuario fluida en cualquier dispositivo, desde móvil a escritorio.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="font-semibold text-lg text-green-400">Backend con Microservicios</h3>
+                        <p class="mt-2 text-gray-300">Arquitectura robusta para garantizar la escalabilidad y el rendimiento a futuro.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="font-semibold text-lg text-green-400">Bases de Datos Flexibles</h3>
+                        <p class="mt-2 text-gray-300">Uso de PostgreSQL y MongoDB, con exploración de Blockchain para trazabilidad.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="font-semibold text-lg text-green-400">Inteligencia Artificial</h3>
+                        <p class="mt-2 text-gray-300">Chatbot para soporte básico y un motor de matching para conectar usuarios.</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg">
+                        <h3 class="font-semibold text-lg text-green-400">Notificaciones e Integración GPS</h3>
+                        <p class="mt-2 text-gray-300">Alertas en tiempo real y uso de APIs de mapas para logística y búsquedas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Hydro-Connect. Todos los derechos reservados.</p>
+            <p class="text-sm text-gray-400 mt-2">Impulsando la agricultura sostenible del mañana.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
